@@ -1,0 +1,22 @@
+/* ===== Projects Page Extras ===== */
+.project-box {
+  transition: transform 0.3s ease;
+}
+
+.project-box:hover {
+  transform: translateY(-4px);
+}
+
+.tag {
+  display: inline-block;
+  background-color: #2e060a;
+  color: #c1121f;
+  border: 1px solid #c1121f;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  padding: 4px 12px;
+  border-radius: 20px;
+  margin-bottom: 12px;
+}
